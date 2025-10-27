@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <changeSet id="003-insert-initial-hotels" author="system">
+        <insert tableName="hotels">
+            <column name="id" value="1"/>
+            <column name="name" value="Hilton Warsaw City"/>
+            <column name="description" value="Modern hotel in the heart of Warsaw with panoramic city views."/>
+            <column name="brand" value="Hilton"/>
+            <column name="house_number" value="27"/>
+            <column name="street" value="Grzybowska Street"/>
+            <column name="city" value="Warsaw"/>
+            <column name="country" value="Poland"/>
+            <column name="post_code" value="00-844"/>
+            <column name="phone" value="+48 22 356 55 55"/>
+            <column name="email" value="reservations@hiltonwarsaw.com"/>
+            <column name="check_in" value="15:00"/>
+            <column name="check_out" value="12:00"/>
+        </insert>
+
+        <insert tableName="hotels">
+            <column name="id" value="2"/>
+            <column name="name" value="Sheraton Grand Krakow"/>
+            <column name="description" value="Elegant hotel located near the historic Old Town district."/>
+            <column name="brand" value="Sheraton"/>
+            <column name="house_number" value="7"/>
+            <column name="street" value="Powisle Street"/>
+            <column name="city" value="Krakow"/>
+            <column name="country" value="Poland"/>
+            <column name="post_code" value="31-101"/>
+            <column name="phone" value="+48 12 662 10 00"/>
+            <column name="email" value="info@sheratonkrakow.com"/>
+            <column name="check_in" value="14:00"/>
+            <column name="check_out" value="11:00"/>
+        </insert>
+
+        <insert tableName="hotels">
+            <column name="id" value="3"/>
+            <column name="name" value="InterContinental Prague"/>
+            <column name="description" value="Luxury hotel offering breathtaking views of Prague Castle."/>
+            <column name="brand" value="InterContinental"/>
+            <column name="house_number" value="43"/>
+            <column name="street" value="Pařížská Street"/>
+            <column name="city" value="Prague"/>
+            <column name="country" value="Czech Republic"/>
+            <column name="post_code" value="110 00"/>
+            <column name="phone" value="+420 296 631 111"/>
+            <column name="email" value="reservations@icprague.com"/>
+            <column name="check_in" value="16:00"/>
+            <column name="check_out" value="12:00"/>
+        </insert>
+
+        <insert tableName="hotels">
+            <column name="id" value="4"/>
+            <column name="name" value="Radisson Blu Budapest"/>
+            <column name="description" value="Contemporary hotel situated on the banks of the Danube River."/>
+            <column name="brand" value="Radisson Blu"/>
+            <column name="house_number" value="6"/>
+            <column name="street" value="Bem Rakpart"/>
+            <column name="city" value="Budapest"/>
+            <column name="country" value="Hungary"/>
+            <column name="post_code" value="1027"/>
+            <column name="phone" value="+36 1 374 50 00"/>
+            <column name="email" value="hotel@radissonbudapest.com"/>
+            <column name="check_in" value="14:00"/>
+            <column name="check_out" value="11:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="004-insert-hotel-amenities" author="system">
+        <!-- Hilton Warsaw City amenities -->
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="1"/>
+            <column name="amenity" value="Free Wi-Fi"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="1"/>
+            <column name="amenity" value="Spa"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="1"/>
+            <column name="amenity" value="Gym"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="1"/>
+            <column name="amenity" value="24h Room Service"/>
+        </insert>
+
+        <!-- Sheraton Grand Krakow amenities -->
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="2"/>
+            <column name="amenity" value="Swimming Pool"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="2"/>
+            <column name="amenity" value="Free Parking"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="2"/>
+            <column name="amenity" value="Business Center"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="2"/>
+            <column name="amenity" value="Bar"/>
+        </insert>
+
+        <!-- InterContinental Prague amenities -->
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="3"/>
+            <column name="amenity" value="Pet Friendly"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="3"/>
+            <column name="amenity" value="Rooftop Bar"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="3"/>
+            <column name="amenity" value="Concierge Service"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="3"/>
+            <column name="amenity" value="Sauna"/>
+        </insert>
+
+        <!-- Radisson Blu Budapest amenities -->
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="4"/>
+            <column name="amenity" value="Gourmet Restaurant"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="4"/>
+            <column name="amenity" value="Valet Parking"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="4"/>
+            <column name="amenity" value="Luxury Spa"/>
+        </insert>
+        <insert tableName="hotel_amenities">
+            <column name="hotel_id" value="4"/>
+            <column name="amenity" value="Conference Rooms"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
